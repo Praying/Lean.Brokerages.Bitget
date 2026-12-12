@@ -1,0 +1,23 @@
+{
+  "name": "Bitget",
+  "description": "Local LEAN plugin for Bitget USDT spot and linear perpetuals. See README for supported order directions and account modes.",
+  "platforms-features": [{
+    "Platforms": ["Cloud Platform", "Local Platform", "LEAN CLI"],
+    "Download Data": [0, 1, 0],
+    "Backtesting": [0, 0, 0],
+    "Optimization": [0, 0, 0],
+    "Live Trading": [0, 1, 0]
+  }],
+  "order-types": ["Market", "Limit"],
+  "assets": ["Crypto Spot", "Crypto Futures"],
+  "brokerage-url": "https://www.bitget.com/",
+  "documentation": "https://github.com/Praying/Lean.Brokerages.Bitget/blob/dev/README.md",
+  "module-specification": {
+    "download": {
+      "data-types": ["Trade"],
+      "resolutions": ["Minute", "Hour", "Daily"],
+      "security-types": ["Crypto", "CryptoFuture"],
+      "markets": ["bitget"]
+    }
+  }
+}
